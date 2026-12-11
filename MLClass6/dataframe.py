@@ -60,3 +60,37 @@ dtypes: int64(2), str(4)
 memory usage: 19.1 KB
 None
 '''
+
+#Now for all the numeric column we can perform certain mathematics here it is how 
+print(a.describe())
+'''
+---------------OUTPUT---------------
+              age       marks
+count  300.000000  300.000000
+mean    21.183333   71.683333
+std      1.219842   18.190272
+min     19.000000   38.000000
+25%     20.000000   56.750000
+50%     21.000000   75.000000
+75%     22.000000   86.250000
+max     24.000000   99.000000
+'''
+print("----------------------------")
+
+# Getting a column we do is pass the column name under the DataFrame as index 
+print(a["name"])
+
+# If two columns nikalne h toh we just can't write as , and then other we have to pass as whole list so 
+print(a[["name","age"]])
+
+
+# _________________Gettting at rows___________________
+'''
+df.loc[0]       #row by label     (This uses the indexes)
+df.iloc[0]      #row by position  (This uses python lists)
+'''
+
+print(a.loc[0])
+print(a.iloc[0])
+
+
