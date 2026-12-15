@@ -93,4 +93,7 @@ df.iloc[0]      #row by position  (This uses python lists)
 print(a.loc[0])
 print(a.iloc[0])
 
+#for loc we use strings or name of column as index 
+#for iloc we use integers as index   
+
 
