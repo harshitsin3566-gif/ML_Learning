@@ -11,6 +11,14 @@ def load_model():
     y = students["passed"]
     return LogisticRegression(max_iter=1000).fit(X, y)
 
+# return LogisticRegression(max_iter=1000).fit(X, y) 
+'''
+this can also be written as 
+model = LogisticRegression(max_iter=1000)
+model.fit(X,y)
+return model
+
+'''
 model = load_model()
 
 hours = st.slider("Hours studied", 0.0, 10.0, 5.0, step=0.1)
