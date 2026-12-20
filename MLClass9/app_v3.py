@@ -25,6 +25,8 @@ hours = st.slider("Hours studied", 0.0, 10.0, 5.0, step=0.1)
 attendance = st.slider("Attendance %", 40, 100, 75)
 prev_marks = st.slider("Previous marks", 0, 100, 60)
 
+
+# Why this button is in if coz when we click button its true unless its false thats the logic of that 
 if st.button("Predict"):
     one = pd.DataFrame([[hours, attendance, prev_marks]],
                        columns=["hours_studied", "attendance", "prev_marks"])
