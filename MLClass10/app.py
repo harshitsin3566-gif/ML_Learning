@@ -53,6 +53,15 @@ if st.button("Predict", type="primary"):
     prediction = model.predict(one_student)[0]
     chance = model.predict_proba(one_student)[0][1]
 
+# .predict : works out z , then only checks above one or below  (uss score ke basis pe batata h ki pass h ya fail )
+# .predict_proba : multiply and add about z
+#                  put z through the sigmoid    (z ki value ko nikal ke sigmoid me daal ta h)
+# i we haven't called predict_proba the predict automatically calls it under the table 
+    
+    '''
+    .fit() finds the weights -> the weights gives us the score -> the sigmoid turns the score into a chance -> above 50% means pass
+    
+    '''
     st.divider()
 
     if prediction == 1:
